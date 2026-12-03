@@ -6,3 +6,11 @@ allowBuilds:
 packages:
   - apps/*
   - packages/*
+
+overrides:
+  cross-spawn@6: 6.0.7
+  cross-spawn@7: 7.1.0
+
+minimumReleaseAgeExclude:
+  - cross-spawn@6.0.7
+  - cross-spawn@7.1.0
