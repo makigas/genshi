@@ -29,6 +29,6 @@
     "stylelint-order": "^9.0.0",
     "stylelint-prettier": "^5.1.0"
   },
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.27.0",
   "private": true
 }
