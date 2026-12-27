@@ -37,13 +37,13 @@
 	"sideEffects": [
 		"**/*.css"
 	],
-	"svelte": "./dist/index.js",
-	"types": "./dist/index.d.ts",
+	"svelte": "./dist/src/index.js",
+	"types": "./dist/types/index.d.ts",
 	"type": "module",
 	"exports": {
 		".": {
-			"types": "./dist/index.d.ts",
-			"svelte": "./dist/index.js"
+			"types": "./dist/types/index.d.ts",
+			"svelte": "./dist/src/index.js"
 		}
 	},
 	"peerDependencies": {
@@ -58,18 +58,18 @@
 		"@fontsource/montserrat": "^5.3.1",
 		"@lucide/svelte": "^1.94.0",
 		"@makigas/genshi": "workspace:*",
-		"@sveltejs/package": "^3.0.3",
+		"@sveltejs/package": "^4.0.1",
 		"eslint": "^10.17.0",
 		"eslint-config-prettier": "^10.2.0",
 		"eslint-plugin-svelte": "^3.24.1",
-		"globals": "^17.15.0",
+		"globals": "^17.15.1",
 		"prettier": "^3.10.3",
 		"prettier-plugin-svelte": "^4.2.0",
 		"publint": "^0.3.25",
 		"svelte": "^5.63.0",
-		"svelte-check": "^4.8.1",
+		"svelte-check": "^4.8.2",
 		"typescript": "^6.0.3",
-		"typescript-eslint": "^8.76.0"
+		"typescript-eslint": "^8.77.0"
 	},
 	"keywords": [
 		"svelte",
