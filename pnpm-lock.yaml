@@ -254,8 +254,8 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@lucide/svelte':
-        specifier: ^1.94.0
-        version: 1.94.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))
+        specifier: ^1.95.0
+        version: 1.95.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))
       astro:
         specifier: ^7.5.3
         version: 7.5.3(@astrojs/markdown-remark@7.4.0(supports-color@5.5.0))(@typescript-eslint/types@8.77.0)(sass@1.109.0)(yaml@2.9.1)
@@ -286,8 +286,8 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@lucide/svelte':
-        specifier: ^1.94.0
-        version: 1.94.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))
+        specifier: ^1.95.0
+        version: 1.95.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))
       '@makigas/genshi':
         specifier: workspace:*
         version: link:../css
@@ -894,8 +894,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@lucide/svelte@1.94.0':
-    resolution: {integrity: sha512-mS8AiC38M0lZ25gve4k4Fyw9K5ATWZlcbTOSRoaXsxqXTcVH0Xkxek7Pdk84Kac3sl7FXQn1wK/ItvCFD4ufyg==}
+  '@lucide/svelte@1.95.0':
+    resolution: {integrity: sha512-vBgvozB9QaQUT/WPqj6p5A5DpJvALLXtgvHrTHo4GeotnpCIBwZNwAJw702m6Xj7CW7vAr8o9IFdS4o6crJknA==}
     peerDependencies:
       svelte: ^5
 
@@ -4122,7 +4122,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@lucide/svelte@1.94.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))':
+  '@lucide/svelte@1.95.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))':
     dependencies:
       svelte: 5.63.0(@typescript-eslint/types@8.77.0)
 
