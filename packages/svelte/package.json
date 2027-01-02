@@ -55,7 +55,7 @@
 	"devDependencies": {
 		"@eslint/compat": "^2.1.1",
 		"@eslint/js": "^10.0.1",
-		"@fontsource/montserrat": "^6.0.0",
+		"@fontsource/montserrat": "^6.0.1",
 		"@lucide/svelte": "^1.96.0",
 		"@makigas/genshi": "workspace:*",
 		"@sveltejs/package": "^4.0.1",
